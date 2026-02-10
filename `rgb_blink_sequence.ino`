@@ -1,0 +1,125 @@
+
+int redPin = 9;
+int greenPin = 10;
+int bluePin = 11;
+
+// Set your custom color values (0-255)
+int redValuex = 0;
+int greenValuex = 255;
+int blueValuex = 0;
+
+int redValuey = 0;
+int greenValuey = 0;
+int blueValuey = 255;
+
+int redValuez = 255;
+int greenValuez = 0;
+int blueValuez = 0;
+
+void setup() {
+  pinMode(redPin, OUTPUT);
+  pinMode(greenPin, OUTPUT);
+  pinMode(bluePin, OUTPUT);
+}
+
+void loop() {
+  // Turn ON with your chosen color
+  analogWrite(redPin, redValuex);
+  analogWrite(greenPin, greenValuex);
+  analogWrite(bluePin, blueValuex);
+  delay(100); // ON for 1 second
+
+  // Turn OFF
+  analogWrite(redPin, 0);
+  analogWrite(greenPin, 0);
+  analogWrite(bluePin, 0);
+  delay(100); // OFF for 1 second
+
+  analogWrite(redPin, redValuey);
+  analogWrite(greenPin, greenValuey);
+  analogWrite(bluePin, blueValuey);
+  delay(100); 
+
+  analogWrite(redPin, 0);
+  analogWrite(greenPin, 0);
+  analogWrite(bluePin, 0);
+  delay(100); // OFF for 1 second
+
+  analogWrite(redPin, redValuez);
+  analogWrite(greenPin, greenValuez);
+  analogWrite(bluePin, blueValuez);
+  delay(100); 
+
+  analogWrite(redPin, 0);
+  analogWrite(greenPin, 0);
+  analogWrite(bluePin, 0);
+  delay(100); // OFF for 1 second
+  
+  // next phase1
+
+    analogWrite(redPin, redValuex);
+  analogWrite(greenPin, greenValuex);
+  analogWrite(bluePin, blueValuex);
+  delay(500); // ON for 1 second
+
+  // Turn OFF
+  analogWrite(redPin, 0);
+  analogWrite(greenPin, 0);
+  analogWrite(bluePin, 0);
+  delay(500); // OFF for 1 second
+
+  analogWrite(redPin, redValuey);
+  analogWrite(greenPin, greenValuey);
+  analogWrite(bluePin, blueValuey);
+  delay(500); 
+
+  analogWrite(redPin, 0);
+  analogWrite(greenPin, 0);
+  analogWrite(bluePin, 0);
+  delay(500); // OFF for 1 second
+
+  analogWrite(redPin, redValuez);
+  analogWrite(greenPin, greenValuez);
+  analogWrite(bluePin, blueValuez);
+  delay(500); 
+
+  analogWrite(redPin, 0);
+  analogWrite(greenPin, 0);
+  analogWrite(bluePin, 0);
+  delay(500); // OFF for 1 second
+
+  // phase2
+  
+    // Turn ON with your chosen color
+  analogWrite(redPin, redValuex);
+  analogWrite(greenPin, greenValuex);
+  analogWrite(bluePin, blueValuex);
+  delay(1000); // ON for 1 second
+
+  // Turn OFF
+  analogWrite(redPin, 0);
+  analogWrite(greenPin, 0);
+  analogWrite(bluePin, 0);
+  delay(1000); // OFF for 1 second
+
+  analogWrite(redPin, redValuey);
+  analogWrite(greenPin, greenValuey);
+  analogWrite(bluePin, blueValuey);
+  delay(1000); 
+
+  analogWrite(redPin, 0);
+  analogWrite(greenPin, 0);
+  analogWrite(bluePin, 0);
+  delay(1000); // OFF for 1 second
+
+  analogWrite(redPin, redValuez);
+  analogWrite(greenPin, greenValuez);
+  analogWrite(bluePin, blueValuez);
+  delay(1000); 
+
+  analogWrite(redPin, 0);
+  analogWrite(greenPin, 0);
+  analogWrite(bluePin, 0);
+  delay(1000); // OFF for 1 second
+
+}
